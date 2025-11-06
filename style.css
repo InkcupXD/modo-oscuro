@@ -1,0 +1,84 @@
+/* Estilos Generales */
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Contenedor del Logo */
+.logo-container {
+    border: 2px dashed #ccc;
+    padding: 10px 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: #e9e9e9;
+}
+
+/* Encabezado */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555;
+    font-weight: bold;
+}
+
+#theme-toggle {
+    padding: 10px 15px;
+    border: 1px solid #333;
+    background-color: #333;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Contenido Principal */
+.main-content {
+    padding: 2rem;
+    text-align: center;
+}
+
+/* --- MODO OSCURO --- */
+body.dark-mode {
+    background-color: #121212;
+    color: #f4f4f4;
+}
+
+body.dark-mode header {
+    background-color: #1e1e1e;
+    box-shadow: 0 2px 5px rgba(255,255,255,0.1);
+}
+
+body.dark-mode nav a {
+    color: #ccc;
+}
+
+body.dark-mode .logo-container {
+    background-color: #2a2a2a;
+    border-color: #555;
+}
+
+body.dark-mode #theme-toggle {
+    background-color: #f4f4f4;
+    color: #121212;
+    border-color: #f4f4f4;
+}
